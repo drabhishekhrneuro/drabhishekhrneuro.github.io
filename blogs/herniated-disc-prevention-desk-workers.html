@@ -3,86 +3,159 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog | Dr. Abhishek H R</title>
-  <meta name="description" content="Educational articles by Dr. Abhishek H R on stroke awareness, spine health, head injuries, and neurovascular care explained in simple language.">
-  <link rel="icon" type="image/svg+xml" href="logo.svg">
-  <link rel="canonical" href="https://drabhishekhrneuro.com/blog.html">
+  <title>Prevent a Herniated Disc at Your Desk | Spine Tips</title>
+  <meta name="description" content="Sitting for 9+ hours a day? Learn 5 simple desk habits to protect your lower back and prevent a herniated disc before pain starts.">
+  <link rel="canonical" href="https://drabhishekhrneuro.com/blogs/herniated-disc-prevention-desk-workers.html">
 
-  <!-- Open Graph & Social Preview Tags -->
-  <meta property="og:title" content="Blog | Dr. Abhishek H R">
-  <meta property="og:description" content="Educational articles by Dr. Abhishek H R on stroke awareness, spine health, head injuries, and neurovascular care explained in simple language.">
-  <meta property="og:url" content="https://drabhishekhrneuro.com/blog.html">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://drabhishekhrneuro.com/photo1.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Blog | Dr. Abhishek H R">
-  <meta name="twitter:description" content="Educational articles by Dr. Abhishek H R on stroke awareness, spine health, head injuries, and neurovascular care explained in simple language.">
-  <meta name="twitter:image" content="https://drabhishekhrneuro.com/photo1.jpg">
+  <link rel="icon" type="image/svg+xml" href="../logo.svg">
 
-  <!-- Google Fonts for Typography Consistency -->
+  <!-- Google Fonts & Font Awesome Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <!-- Open Graph / Social Preview Tags -->
+  <meta property="og:title" content="Prevent a Herniated Disc at Your Desk | Spine Tips">
+  <meta property="og:description" content="Sitting for 9+ hours a day? Learn 5 simple desk habits to protect your lower back and prevent a herniated disc before pain starts.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://drabhishekhrneuro.com/blogs/herniated-disc-prevention-desk-workers.html">
+  <meta property="og:image" content="https://drabhishekhrneuro.com/blog-images/desk-posture-herniated-disc.webp">
+
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prevent a Herniated Disc at Your Desk | Spine Tips">
+  <meta name="twitter:description" content="Sitting for 9+ hours a day? Learn 5 simple desk habits to protect your lower back and prevent a herniated disc before pain starts.">
+  <meta name="twitter:image" content="https://drabhishekhrneuro.com/blog-images/desk-posture-herniated-disc.webp">
+
+  <!-- Link to your existing stylesheet (one folder up) -->
+  <link rel="stylesheet" href="../style.css">
+
   <style>
-    .blog-search {
+    main.container {
+      width: 100%;
+      max-width: 100%;
+      padding: 20px 0;
+    }
+    .condition-detail-header {
       text-align: center;
-      margin-bottom: 20px;
+      padding: 20px 20px 10px;
     }
-    .blog-search input {
-      width: 60%;
-      max-width: 500px;
-      padding: 10px 16px;
-      border-radius: 25px;
-      border: 1px solid #ccc;
-      font-family: inherit;
+    .condition-category {
+      color: #1f5f8b;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.9rem;
     }
-    .blog-categories .tab.active {
-      background-color: #004080;
-      color: #ffffff;
+    .symptom-box {
+      background: #f8fafc;
+      border-left: 4px solid #1f5f8b;
+      padding: 15px 20px;
+      margin-bottom: 12px;
+      border-radius: 0 6px 6px 0;
     }
-    .blog-status {
-      text-align: center;
-      margin-bottom: 20px;
-      font-size: 0.95rem;
+    .symptom-box h3,
+    .symptom-box h4 {
+      margin: 0 0 5px 0;
+      color: #102a43;
+      font-size: 1.05rem;
+    }
+    .symptom-box p {
+      margin: 0;
       color: #486581;
+      font-size: 0.95rem;
     }
-    @media (max-width: 850px) {
-      .blog-search input {
-        width: 90%;
-      }
+    .breadcrumb {
+      margin-bottom: 20px;
+      padding: 0 20px;
+      font-size: 0.9rem;
+    }
+    .breadcrumb a {
+      color: #1f5f8b;
+      text-decoration: none;
+    }
+    .info-section,
+    .appointment {
+      width: 100%;
+      max-width: 100%;
+      margin: 30px 0;
+      padding: 30px 20px;
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      border-radius: 0;
+      box-sizing: border-box;
+    }
+    .info-section h2 {
+      color: #004080;
+      margin-bottom: 15px;
+    }
+    .info-section h3 {
+      color: #102a43;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+    .featured-image {
+      display: block;
+      width: 100%;
+      max-width: 820px;
+      height: auto;
+      margin: 20px auto 10px;
+      border-radius: 8px;
+    }
+    .diagram-note {
+      padding: 0 20px;
+      font-size: 0.9rem;
+      color: #486581;
+      text-align: center;
     }
   </style>
 
-  <!-- JSON-LD Schema -->
+  <!-- MedicalWebPage + FAQPage Structured Data (SEO Schema) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MedicalWebPage",
-    "name": "Blog | Dr. Abhishek H R",
-    "url": "https://drabhishekhrneuro.com/blog.html",
-    "description": "Educational articles by Dr. Abhishek H R on stroke awareness, spine health, head injuries, and neurovascular care explained in simple language.",
-    "image": "https://drabhishekhrneuro.com/photo1.jpg",
-    "about": {
-      "@type": "MedicalSpecialty",
-      "name": "Neurosurgery"
-    },
-    "audience": {
-      "@type": "MedicalAudience",
-      "audienceType": "Patient"
-    },
-    "author": {
-      "@type": "Physician",
-      "name": "Dr. Abhishek H R",
-      "url": "https://drabhishekhrneuro.com/"
-    },
-    "reviewedBy": {
-      "@type": "Physician",
-      "name": "Dr. Abhishek H R",
-      "url": "https://drabhishekhrneuro.com/"
-    }
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "headline": "5 Easy-to-Apply Desk Habits to Prevent a Herniated Disc (For IT & Office Workers)",
+        "description": "Sitting for 9+ hours a day? Learn 5 simple desk habits to protect your lower back and prevent a herniated disc before pain starts.",
+        "url": "https://drabhishekhrneuro.com/blogs/herniated-disc-prevention-desk-workers.html",
+        "image": "https://drabhishekhrneuro.com/blog-images/desk-posture-herniated-disc.webp",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "author": {
+          "@type": "Person",
+          "name": "Dr Abhishek H R"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Dr Abhishek H R Neurosurgery"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can sitting too long really cause a herniated disc?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Prolonged slouching increases pressure inside your lower-back discs day after day. Combined with weak core muscles, this makes a disc prolapse much more likely over time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a standing desk better for preventing a herniated disc?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standing all day can also tire your back and legs. The healthiest approach is switching between sitting, standing and short walking breaks throughout your shift."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -91,74 +164,112 @@
   <!-- Header -->
   <header class="navbar">
     <div class="logo-name">
-      <img src="logo.svg" alt="Dr. Abhishek H R" class="logo">
+      <img src="../logo.svg" alt="Dr. Abhishek H R" class="logo">
       <div class="doctor-info">
         <span class="doctor-name">Dr. Abhishek H R</span>
         <span class="doctor-title">Hybrid Neurosurgeon</span>
       </div>
     </div>
     <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="patient-info.html">Patient Information</a>
-      <a href="blog.html" class="active">Blog</a>
-      <a href="contact.html">Contact</a>
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../patient-info.html">Patient Information</a>
+      <a href="../blog.html" class="active">Blog</a>
+      <a href="../contact.html">Contact</a>
     </nav>
   </header>
 
-  <!-- Blog Section -->
-  <section class="blog-section" style="padding: 40px 20px; max-width: 1100px; margin: 0 auto;">
-    <h1 style="text-align: center; margin-bottom: 20px;">Blog</h1>
+  <main class="container">
 
-    <!-- Search Bar -->
-    <div class="blog-search">
-      <input type="text" id="searchInput" placeholder="Search blog posts..." onkeyup="filterPosts()">
+    <!-- Breadcrumb Navigation -->
+    <div class="breadcrumb">
+      <a href="../blog.html">&larr; Back to Blog</a>
     </div>
 
-    <!-- Category Tabs (Clicking an active tab again shows all posts) -->
-    <div class="blog-categories" style="text-align: center; margin-bottom: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-      <button type="button" class="tab" data-category="brain" onclick="toggleCategory('brain')">Brain</button>
-      <button type="button" class="tab" data-category="spine" onclick="toggleCategory('spine')">Spine</button>
-      <button type="button" class="tab" data-category="stroke" onclick="toggleCategory('stroke')">Stroke</button>
-      <button type="button" class="tab" data-category="neurovascular" onclick="toggleCategory('neurovascular')">Neurovascular</button>
-    </div>
+    <!-- Article Header -->
+    <section class="condition-detail-header">
+      <span class="condition-category">Spine Care &amp; Prevention</span>
+      <h1>5 Easy-to-Apply Desk Habits to Prevent a Herniated Disc (For IT &amp; Office Workers)</h1>
+      <img
+        src="../blog-images/desk-posture-herniated-disc.webp"
+        alt="Comparison of poor slouching posture and proper desk setup to prevent a herniated disc"
+        class="featured-image"
+      >
+      <p class="diagram-note"><em>Slouching over a low laptop increases pressure on your lower-back discs, while an eye-level screen, lumbar support and flat feet keep your spine in a healthy neutral position.</em></p>
+    </section>
 
-    <div id="filterStatus" class="blog-status">Showing all posts</div>
+    <!-- Intro Section -->
+    <section class="info-section">
+      <p>A 40-year-old IT professional came to OPD with low back pain thinking it was a <strong>herniated disc</strong>. She is not the only one in that age group coming with such complaints. Let us try to understand why they are more prone to slipped discs and how small changes in lifestyle can have a big impact on their spine.</p>
+      <p>A disc prolapse happens when the gel-like cushion between the bones in your lower back breaks through a tear or weak spot in its outer ring. I have explained more about herniated discs on <a href="../lumbar-disc-prolapse.html">this page</a>. Spending nine or ten hours hunched over a laptop can quietly wear down your lower back, eventually causing a disc prolapse. You might notice mild stiffness after work at first, then a dull backache that lingers into the weekend. Over time, constant sitting pressure pushes a disc out of its position and presses on nearby nerves.</p>
+      <p>The good news is that protecting your back does not require an expensive standing desk or intense workouts. Whether you work from home or spend most of your time on bumpy roads in Bengaluru, five small daily habits can lower your risk and keep your spine comfortable.</p>
+    </section>
 
-    <!-- Master Blog Posts List (Add each new blog card once with its data-category) -->
-    <div id="blogPostsList">
+    <!-- Why Desk Jobs Strain the Spine -->
+    <section class="info-section">
+      <h2>Why Desk Jobs Put Extra Pressure on Your Spine</h2>
+      <p>A disc between two bones works like a shock absorber for everyday activities. Interestingly, sitting puts more steady pressure on your lower-back discs than standing or walking does. When you slouch forward toward a screen, that pressure climbs even higher.</p>
+      <p>Over months and years, this repeated strain can weaken the outer protective wall of a disc and trigger a disc prolapse. Whether your doctor calls it a herniated disc or a ruptured disc, the problem rarely happens overnight. Although symptoms may sometimes start suddenly, the cause can be traced to everyday desk habits.</p>
+    </section>
 
-     <article class="info-section" data-category="spine">
-        <a href="blogs/herniated-disc-prevention-desk-workers.html">
-          <img
-            src="blog-images/desk-posture-herniated-disc.webp"
-            alt="Comparison of poor slouching posture and proper desk setup to prevent a herniated disc"
-            style="width: 100%; max-width: 420px; height: auto; border-radius: 8px; margin: 0 auto 12px; display: block;"
-            loading="lazy"
-          >
-        </a>
-        <h3>5 Easy-to-Apply Desk Habits to Prevent a Herniated Disc (For IT &amp; Office Workers)</h3>
-        <p>Sitting for 9+ hours a day? Learn 5 simple desk habits to protect your lower back and prevent a herniated disc before pain starts.</p>
-        <p><a href="blogs/herniated-disc-prevention-desk-workers.html" class="btn btn-lightblue">Read Article</a></p>
-      </article>
+    <!-- 5 Habits Section -->
+    <section class="info-section">
+      <h2>5 Simple Habits to Prevent a Herniated Disc at Work</h2>
 
-      <article class="info-section" data-category="stroke">
-        <h3>Understanding Stroke</h3>
-        <p>Coming soon...</p>
-      </article>
+      <h3>1. Follow the 45-Minute Movement Rule</h3>
+      <p>Even a perfect sitting posture becomes harmful if you hold it all day. Set a gentle timer every 45 minutes to stand up, stretch your shoulders and walk for two minutes. Grab a glass of water or take a short phone call standing up. Brief breaks unload pressure from your spinal discs and keep blood flowing.</p>
 
-      <article class="info-section" data-category="brain">
-        <h3>Head Injury Awareness</h3>
-        <p>Coming soon...</p>
-      </article>
+      <h3>2. Raise Your Screen to Eye Level</h3>
+      <p>Working directly on a low laptop forces your head to bend forward and rounds your entire back. Use a simple laptop stand—or even a stack of two thick books—to bring the top of your screen to eye level. Pair it with an external keyboard and mouse so your shoulders stay relaxed while you type.</p>
 
-      <article class="info-section" data-category="neurovascular">
-        <h3>Spinal DAVF</h3>
-        <p>Coming soon...</p>
-      </article>
+      <h3>3. Support Your Lower Back Curve</h3>
+      <p>Your lower back naturally curves slightly inward. Most office chairs leave a small gap behind your waist, causing you to slump into a C-shape. Place a rolled-up towel or a firm lumbar cushion right at your lower back so you stay upright without straining.</p>
 
-    </div>
-  </section>
+      <h3>4. Keep Your Feet Flat (Skip Crossing Your Legs)</h3>
+      <p>Crossing your legs or tucking them under your chair tilts your pelvis unevenly. That subtle twist adds lopsided stress to one side of your spine. Adjust your chair height so your knees sit roughly level with your hips and both feet rest flat on the floor.</p>
+
+      <h3>5. Reset Your Posture After Long Commutes</h3>
+      <p>Sitting through traffic on bumpy roads right after an eight-hour shift doubles the load on your spine. Never bend straight down to lift a heavy laptop backpack or grocery bag the moment you step out of a car or off a two-wheeler. Take a two-minute slow walk first and always bend your knees when lifting.</p>
+
+      <div class="symptom-box">
+        <h4>Key Takeaway</h4>
+        <p>Small posture resets every 45 minutes protect your spine far better than one long stretch at the end of a painful workday.</p>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="info-section">
+      <h2>Quick Desk-Worker FAQs</h2>
+      <div class="symptom-box">
+        <h3>Can sitting too long really cause a herniated disc?</h3>
+        <p>Yes. Prolonged slouching increases pressure inside your lower-back discs day after day. Combined with weak core muscles, this makes a disc prolapse much more likely over time.</p>
+      </div>
+      <div class="symptom-box">
+        <h3>Is a standing desk better for preventing a herniated disc?</h3>
+        <p>Standing all day can also tire your back and legs. The healthiest approach is switching between sitting, standing and short walking breaks throughout your shift.</p>
+      </div>
+    </section>
+
+    <!-- Conclusion Section -->
+    <section class="info-section">
+      <h2>Conclusion &amp; Next Steps</h2>
+      <p>Preventing a herniated disc starts with the small choices you make between meetings. Start with just one habit tomorrow—like raising your laptop screen or walking for two minutes every 45 minutes—and build from there.</p>
+      <p>If you are already feeling persistent back pain, leg tingling or numbness, read our plain-language guides on <a href="../procedures.html#spine-surgery">disc prolapse treatment</a> on drabhishekhrneuro.com. Helping older parents protect their backs too? Keep an eye out for our next guide on simple spine habits for seniors.</p>
+      <!-- Once Post 2 is live in /blogs/, replace "simple spine habits for seniors" above with:
+      <a href="herniated-disc-prevention-seniors.html">simple spine habits for seniors</a> -->
+    </section>
+
+    <!-- Call to Action -->
+    <section class="appointment">
+      <div class="container">
+        <a href="../contact.html" class="btn btn-whatsapp">Book an Appointment</a>
+        <a href="https://wa.me/919834741453?text=I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Abhishek" class="btn btn-whatsapp" target="_blank">Consult on WhatsApp</a>
+      </div>
+    </section>
+
+<p class="diagram-note" style="margin: 10px 0 20px;"><em>Note: Illustrations on this page are simplified visual concepts designed for patient education, not exact anatomical references.</em></p>
+
+  </main>
 
   <!-- Footer -->
   <footer>
@@ -175,64 +286,6 @@
       <a href="https://wa.me/919834741453" target="_blank" title="WhatsApp" style="color: #ffffff;"><i class="fa-brands fa-whatsapp"></i></a>
     </div>
   </footer>
-
-  <script>
-    const validCategories = ['brain', 'spine', 'stroke', 'neurovascular'];
-    let activeCategory = 'all';
-
-    function applyFilters() {
-      const query = document.getElementById('searchInput').value.trim().toLowerCase();
-      const posts = document.querySelectorAll('#blogPostsList .info-section');
-      let visibleCount = 0;
-
-      posts.forEach(post => {
-        const postCategory = (post.dataset.category || '').toLowerCase();
-        const matchesCategory = (activeCategory === 'all') || (postCategory === activeCategory);
-        const matchesSearch = !query || post.innerText.toLowerCase().includes(query);
-        const shouldShow = matchesCategory && matchesSearch;
-
-        post.style.display = shouldShow ? 'block' : 'none';
-        if (shouldShow) visibleCount++;
-      });
-
-      document.querySelectorAll('.blog-categories .tab').forEach(tab => {
-        tab.classList.toggle('active', tab.dataset.category === activeCategory);
-      });
-
-      const statusEl = document.getElementById('filterStatus');
-      if (statusEl) {
-        const label = activeCategory === 'all'
-          ? 'Showing all posts'
-          : `Showing ${activeCategory.charAt(0).toUpperCase() + activeCategory.slice(1)} posts (click ${activeCategory.charAt(0).toUpperCase() + activeCategory.slice(1)} again for all posts)`;
-        statusEl.textContent = visibleCount === 0 ? `${label} — no matching posts yet.` : label;
-      }
-    }
-
-    function toggleCategory(category) {
-      if (!validCategories.includes(category)) return;
-      activeCategory = (activeCategory === category) ? 'all' : category;
-
-      if (activeCategory === 'all') {
-        history.replaceState(null, '', window.location.pathname + window.location.search);
-      } else {
-        history.replaceState(null, '', '#' + activeCategory);
-      }
-      applyFilters();
-    }
-
-    function filterPosts() {
-      applyFilters();
-    }
-
-    function syncFromHash() {
-      const hashCat = window.location.hash.replace('#', '').toLowerCase();
-      activeCategory = validCategories.includes(hashCat) ? hashCat : 'all';
-      applyFilters();
-    }
-
-    window.addEventListener('DOMContentLoaded', syncFromHash);
-    window.addEventListener('hashchange', syncFromHash);
-  </script>
 
 </body>
 </html>
